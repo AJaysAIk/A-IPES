@@ -10,17 +10,15 @@
     ".gitignore": "a9b1fb3ae65f7466b562abb0f3a2172303a617d14233f94ce90ff8c397e78223",
     "LEGACY_HARNESS.md": "bc64ff3de47cbd9ecd45bec2b61972c73082d6686f9fd717e9d760a60bbb528c",
     "LICENSE": "c351c7ca8fcd4d27e085735d4128b00174537e039b7e25936e7b6099d488763a",
-    "PUBLICATION.md": "92adff83f425d8f783160a198ccf7ad47b968983a1de6dfd96e378b4a57f6329",
-    "README.md": "285e62b97a3c8afe428e8cdaace765d711f262f001566333135167a794462e9a",
+    "PUBLICATION.md": "72803b75d32af0feb974beac9855cf705f2848762f5e2d2300ebad620d04a0f7",
+    "README.md": "d0cc535ae0c1ef9d4de633e411f2cebbcef65b3773566b22afc8b4e7583453a3",
     "SECURITY.md": "36c3113ab5d359caabc7187ecd340df3b5c2328acecaf227fff65b3ec31cb372",
     "codeguard/Dockerfile": "41d9e85c6fa5edb317d21a8e84574501ed9df621f05f9922d9e80fbb4fd8474b",
-    "codeguard/README.md": "687bffe6580b1ecc3d38861d857c4c19f018ad37601f0cf13094bac5b62a004c",
+    "codeguard/README.md": "d3150bc647bb03af119d0be5f6276f73307b3eaaa93e28b72635b7067d1147ac",
     "codeguard/configs/model.json": "1ff19f22c8e3b688160cfff7409b41b4025f17e29ba84cdbf9520534466c0773",
     "codeguard/configs/rules.yml": "98a66c0932431839025a5448e87afddced96a4fca5a05ec083db12f92bd36d51",
     "codeguard/corpus/manifest.jsonl": "ef5725e0295d48dcf2cd7979e824537fc80d8b6fcbe218dd1a950b68bb7fb740",
-    "codeguard/docs/DUTY_EVIDENCE.md": "1990f44974cdc6f2247f8a43bea15873bb9e1a8ebda094d4ae931be026e9d34d",
-    "codeguard/docs/FINDINGS.md": "ad58ca18a9f6c7badcf2234568a1bf21216a4a85afd6459d814c6b01fdc2fb77",
-    "codeguard/docs/LEARNING_AND_DEMO.md": "c133d5ea0f69f1912d487cb1aa8e6904d3247b6d1ca832c1ba37fb0fda47d321",
+    "codeguard/docs/FINDINGS.md": "4970e02e288d2849ebfe959bc115a4458dfb21e406d9120d209532d0bc077b7a",
     "codeguard/docs/LITERATURE.md": "744e1d78a73a9f79bc15d58b0c38195729bef0e1b7fc8ff2688daec19c8089f5",
     "codeguard/docs/PROTOCOL.md": "91f15fc0bdbe78f2a1a68b0ff7d86fd0df5f63a19fc73fa1b3d9cc38b28277ad",
     "codeguard/docs/VALIDATION.md": "1a9c69b4a861e5230666b323d84622f67703993213d31dff1133dc516e88610d",
@@ -39,7 +37,7 @@
     "codeguard/results/static.json": "b66a698356cc42d73ebba75d1c7962f08d4407f2cbd8a96742f50cf372b459ee",
     "codeguard/results/summary.json": "1145353cc4c8fba498e1dd67cebdafa5cb59e419c2013eb33c1190894ffb65b2",
     "codeguard/results/synthetic_trigger_demo.json": "1803e5b48d6d025a1d45f7ca47d0ec44be6fdabaf0ab537b4fc455062241b72a",
-    "docs/cv-entry.md": "035e07e3f4b4139f67a4a4432c436eec2f47b782581494dab6e1e21265637805",
+    "docs/cv-entry.md": "5cf65b70d76eff354c3538f5bb5eeacf4c63fc69671d8f5e07cb1d0702253f4c",
     "docs/methodology.md": "83f3ddd359a085f62d2732f4a4c92bad66d0204a16fb967acdcb456f6968965e",
     "docs/validation.md": "401897450218cb5c61b8c77457a7471673daafb4114d2ab6aec394c2e34a252a",
     "pyproject.toml": "ae7771dba10360ee6f0e0cdafd3ffa7a90ac5227b754f1ca75374155d9693c65",
@@ -75,5 +73,6 @@
     "tests/test_evaluator.py": "e9f354235f37f145b57f239fa41bc4f388a4bc141f9b6f0a161892d1146c0783",
     "tests/test_metrics.py": "aba427be8b49a5d6f82ec90567c7777c2b800adc1ced28c94b997ff579361b19",
     "tests/test_semgrep_runner.py": "ad81aae0b90d09a810aece152005641cfab0ab47407f9c372e09aa9da73a2186"
-  }
+  },
+  "documentation_revision": "2026-12-19: public documentation cleanup; experiment code and measured results unchanged."
 }

@@ -15,6 +15,6 @@ Publication changes: main extension README and parent navigation; local model pa
 }
 ```
 
-The integrity inventory was regenerated for this public copy. It is unsigned and is not a trusted attestation. All generated implementation and preparation were AI-assisted; no independent authorship or external evaluation is implied. Existing interview-preparation documents describe practice artifacts, not completed employment duties.
+The integrity inventory was regenerated for this public copy. It is unsigned and is not a trusted attestation. All generated implementation and preparation were AI-assisted; no independent authorship or external evaluation is implied.
 
 The extension's original scanner tests were run locally. The new GitHub workflow is supplied to repeat them; its remote result must be checked after pushing. Docker and native presentation software are outside this code publication's validation.

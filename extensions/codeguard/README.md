@@ -38,7 +38,6 @@ Analysis and demonstration use recorded real-model outputs without new inference
 - [Corpus manifest](codeguard/corpus/manifest.jsonl) and [selection replay results](codeguard/results/acquisition.csv)
 - [Validation](codeguard/docs/VALIDATION.md) and [publication provenance](PUBLICATION.md)
 - [Literature reconnaissance](codeguard/docs/LITERATURE.md)
-- [Learning and demo guide](codeguard/docs/LEARNING_AND_DEMO.md)
 
 41 local tests passed including Semgrep integration. The Docker recipe is supplied but its build/run is unverified. The nested historical six-fixture harness remains available separately; its mock results are not LLM results. See [historical harness documentation](LEGACY_HARNESS.md).
 

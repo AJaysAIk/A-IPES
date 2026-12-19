@@ -1,6 +1,6 @@
 # A-IPES CodeGuard: pilot findings
 
-Ajay Sai Kummara | QUB RA interview preparation | 10 October 2026
+Ajay Sai Kummara | 10 October 2026
 
 ## 1. Research claim and scope
 
@@ -112,11 +112,9 @@ The most important limits are a tiny manually labelled corpus with structural si
 
 First independently audit labels and expand structurally distinct families. Freeze a second protocol and fresh holdout before testing new prompts, rules or selector settings. Compare a stronger local model and, with authorised access and applicable terms reviewed, a proprietary API. Separate sensitivity and specificity profiles and align acquisition utility with the actual assurance decision. Evaluate whether any LLM catches errors the static scanner misses. Only then extend the harness to a sandboxed agent workflow and a properly isolated research backdoor study.
 
-## 10. Interview interpretation
+## 10. Interpretation
 
-Present one research line: A-IPES's question, method and budget-dependent dissertation findings, followed by this explicitly labelled transfer pilot. Acknowledge that passive beats active at dissertation budget 2 and that active does not win the CodeGuard primary endpoint. The contribution you can defend is the experimental design, measured failure analysis, practical defence comparison and reproducible evidence.
-
-The full duty map and learning/demo script accompany this report. The candidate should say 'practised' where appropriate, not 'all duties completed'. For duty 8, the research note and demonstration are preparation artifacts, not evidence of publication or industry collaboration.
+The dissertation and this transfer pilot answer related but distinct research questions. Passive performs better at dissertation budget 2, and adaptive selection does not improve the CodeGuard primary endpoint. The pilot contributes a measured failure analysis, a comparison with static analysis and reproducible experimental evidence; it does not establish a general advantage for the adaptive method.
 
 ## References and evidence
 

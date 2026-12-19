@@ -52,10 +52,8 @@ The CPU image supports cached analysis and static review, not MLX inference. Doc
 
 1. `docs/PROTOCOL.md`: frozen questions, budgets, metrics and limitations.
 2. `docs/FINDINGS.md`: complete interpretation, costs and all ablations.
-3. `docs/DUTY_EVIDENCE.md`: honest mapping to the eight QUB duties.
-4. `docs/LEARNING_AND_DEMO.md`: explanation, demonstration and interview practice.
-5. `docs/LITERATURE.md`: primary literature and implementation links.
-6. `results/model.jsonl`, `results/static.json`, `results/acquisition.csv`: raw/derived evidence.
+3. `docs/LITERATURE.md`: primary literature and implementation links.
+4. `results/model.jsonl`, `results/static.json`, `results/acquisition.csv`: raw/derived evidence.
 
 ## Security and provenance boundary
 
